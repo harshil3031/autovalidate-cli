@@ -1,0 +1,40 @@
+{
+  "name": "autovalidate-cli",
+  "version": "1.0.0",
+  "description": "AI-powered self-healing test execution engine for API and React validation.",
+  "main": "bin/index.js",
+  "bin": {
+    "autovalidate": "./bin/index.js"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "testing",
+    "automation",
+    "self-healing",
+    "ai",
+    "validation",
+    "api",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  },
+  "files": [
+    "bin",
+    "core",
+    "skills",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
